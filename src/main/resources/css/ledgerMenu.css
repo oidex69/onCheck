@@ -1,0 +1,57 @@
+#accountContainer{
+    -fx-background-color:#c2dac8;
+
+}
+#vBox{
+    -fx-background-color: #c2dac8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 5);
+}
+
+#scrPane{
+    -fx-background-color: #c2dac8;
+}
+
+#scrPane .button{
+    -fx-background-color: #ffffffce;
+    -fx-pref-width: 200px; /* Preferred width */
+    -fx-min-width: 150px;  /* Minimum width */
+    -fx-max-width: 200px;  /* Maximum width */
+    -fx-pref-height: 30px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 5, 0, 0, 2);
+    -fx-transition-duration: 1s;
+}
+
+#scrPane .button:hover{
+    -fx-background-color: rgba(255, 255, 255, 0.952);
+    -fx-cursor:hand;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+#accountContainer .button{
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(180, 180, 180, 0.2), 10, 0, 0, 5);
+    -fx-background-color: #ffffffce;
+    -fx-border-radius: 20px;
+    -fx-pref-width: 200px; 
+    -fx-min-width: 150px;  
+    -fx-max-width: 250px;  
+    -fx-pref-height: 40px;
+    -fx-transition-duration: 1s;
+}
+
+#accountContainer .button:hover{
+    -fx-background-color: rgba(255, 255, 255, 0.952);
+    -fx-cursor:hand;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+#accountContainer .button:pressed{
+    -fx-background-color: #ffffffce;
+    -fx-cursor:hand;
+    -fx-scale-x: 1.0;
+    -fx-scale-y: 1.0;
+    -fx-transition-duration: 1s;
+
+}

@@ -1,0 +1,65 @@
+.button{
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(180, 180, 180, 0.2), 10, 0, 0, 5);
+    -fx-background-color: #ffffffce;
+    -fx-border-radius: 20px;
+    -fx-pref-width: 200px; 
+    -fx-min-width: 150px; 
+    -fx-max-width: 250px;  
+    -fx-pref-height: 40px;
+    -fx-transition-duration: 1s;
+}
+
+.button:hover{
+    -fx-background-color: rgba(255, 255, 255, 0.952);
+    -fx-cursor:hand;
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.button:pressed{
+    -fx-background-color: #ffffffce;
+    -fx-cursor:hand;
+    -fx-scale-x: 1.0;
+    -fx-scale-y: 1.0;
+    -fx-transition-duration: 1s;
+
+}
+
+#contentVbox{
+    -fx-justify:center;
+    -fx-padding: 30px;
+    -fx-background-color: rgba(255, 255, 255, 0.212);
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 5);
+}
+
+#contentVbox .label{
+    -fx-text-fill:rgb(0, 0, 0);
+    -fx-font-size:20px;
+}
+
+#displayVBox{
+    -fx-justify:center;
+    -fx-padding: 30px;
+    -fx-background-color: rgba(255, 255, 255, 0.212);
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 5);
+}
+
+#displayVBox .label{
+    -fx-font-size: 20px;
+}
+
+.label{
+    -fx-pref-width: 200px; 
+    -fx-pref-height: 20px;
+    -fx-alignment:center;
+    -fx-margin:0 0 10 0;
+}
+
+#showDate{
+    -fx-alignment:center-left;
+}

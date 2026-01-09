@@ -1,0 +1,133 @@
+#vBox{
+    -fx-justify:center;
+    -fx-padding: 30px;
+    -fx-background-color: rgba(255, 255, 255, 0.212);
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 10, 0, 0, 5);
+}
+#vBox .label{
+    -fx-text-fill:rgb(255, 255, 255);
+}
+
+#createAccount{
+    -fx-background-color: #c2dac8;
+    
+}
+/* yo chai create ma jani wala css */
+#createAccountLabel{
+    -fx-text-fill:rgb(255, 255, 255);
+    -fx-font-size:16px;
+    -fx-alignment:center;
+    -fx-content-display:center;
+}
+
+#accountType{
+    -fx-background-color: #ffffff00;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-border-color: #3498db;
+    -fx-border-width: .75px;
+}
+
+.combo-box{
+    -fx-pref-width:250px;
+    -fx-pref-height:35px;
+}
+.combo-box .list-cell {
+    -fx-text-fill: rgb(0, 0, 0); 
+}
+
+.combo-box .text{
+    -fx-text-fill:white;
+}
+
+/* Yeta bata login ma jani ko ko wala css */
+#logIn{
+    -fx-text-fill:white;
+    -fx-font-size:16px;
+    -fx-alignment:center-left;
+    -fx-padding:0 0 0 10;
+}
+#gobackToMainLabel{
+    -fx-text-fill:white;
+    -fx-font-size:16px;
+    -fx-alignment:center-right;
+    -fx-content-display:center;
+}
+
+#errorMessage{
+    -fx-text-fill:rgb(255, 0, 0);
+    -fx-font-size:12px;
+    -fx-alignment:center;
+    -fx-content-display:center;
+}
+
+
+#createAccountLabel:hover{
+    -fx-cursor:hand;
+    -fx-underline: true;
+}
+
+#logIn:hover{
+    -fx-cursor:hand;
+    -fx-underline: true;
+}
+
+#createAccount{
+    -fx-background-color: #c2dac8;
+}
+
+#login{
+    -fx-background-color: #c2dac8;
+}
+
+#createAccountLabel:hover{
+    -fx-cursor:hand;
+    -fx-underline: true;
+}
+
+#createButton,#loginButton{
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(180, 180, 180, 0.2), 10, 0, 0, 5);
+    -fx-background-color: #ffffffa8;
+    -fx-border-radius: 20px;
+    -fx-pref-height:35px;
+    -fx-pref-width:100px;
+}
+
+#userNameField,#passwordField,#createUsrname,#createPassword,#checkPassword{
+    -fx-background-color:#ffffff00;
+    -fx-prompt-text-fill: rgb(255, 255, 255);
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-border-color: #3498db;
+    -fx-border-width: .75px;
+    -fx-padding: 5 5 5 15;
+    -fx-font-size: 14px;
+    -fx-pref-width:250px;
+    -fx-pref-height:35px;
+}
+
+#userNameField:pressed,#passwordField:pressed,#createUsrname:pressed,#createPassword:pressed,#checkPassword:pressed{
+    -fx-border-color: #0099ff;
+    -fx-border-width:1px;
+}
+
+#createButton:hover,#loginButton:hover{
+    -fx-cursor:hand;
+    -fx-background-fill: rgb(255, 255, 255);
+    -fx-effect: dropshadow(gaussian, #aad4b4, 5, .5, 0, 0);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+#createButton:pressed,#loginButton:pressed{
+    -fx-cursor:hand;
+    -fx-background-fill: #ffffffa8;
+    -fx-scale-x: 1.0;
+    -fx-scale-y: 1.0;
+}
+
+
+
