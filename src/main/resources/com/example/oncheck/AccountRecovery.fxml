@@ -9,7 +9,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oncheck.Controller.MainController">
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="500.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/17.0.14" fx:controller="com.example.oncheck.Controller.MainController">
    <children>
       <AnchorPane fx:id="desAnchor" layoutY="100.0" prefHeight="294.0" prefWidth="500.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="100.0">
          <children>
@@ -41,14 +41,14 @@
             </Label>
             <ImageView fitHeight="100.0" fitWidth="307.0" layoutX="14.0" layoutY="13.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
                <image>
-                  <Image url="@css/Logo.jpeg" />
+                  <Image url="@../../../css/Logo.jpeg" />
                </image>
             </ImageView>
          </children>
       </AnchorPane>
    </children>
    <stylesheets>
-      <URL value="@css/Background.css" />
-      <URL value="@css/Button.css" />
+      <URL value="@../../../css/Background.css" />
+      <URL value="@../../../css/Button.css" />
    </stylesheets>
 </AnchorPane>

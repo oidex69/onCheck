@@ -21,7 +21,7 @@
             </Label>
             <ImageView fitHeight="90.0" fitWidth="98.0" layoutY="1.0" pickOnBounds="true" preserveRatio="true" AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="0.0">
                <image>
-                  <Image url="@css/Logo-removebg-preview.png" />
+                  <Image url="@../../../css/Logo-removebg-preview.png" />
                </image>
             </ImageView>
             <Label fx:id="showDate" layoutX="635.6" layoutY="33.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="27.0" prefWidth="97.0" text="12/02/2024" textFill="WHITE" AnchorPane.rightAnchor="-85.60000000000002">
@@ -136,8 +136,8 @@
       </AnchorPane>
    </children>
    <stylesheets>
-      <URL value="@css/Background.css" />
-      <URL value="@css/Button.css" />
-      <URL value="@css/main.css" />
+      <URL value="@../../../css/Background.css" />
+      <URL value="@../../../css/Button.css" />
+      <URL value="@../../../css/main.css" />
    </stylesheets>
 </AnchorPane>

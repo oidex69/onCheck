@@ -796,7 +796,7 @@ public class transactionController implements Initializable {
 
             // After fade-out, change the image and fade it in
             fadeOut.setOnFinished(e -> {
-                addButton.setImage(new Image("css/addHover.png")); // Change to hover image
+                addButton.setImage(new Image(getClass().getResource("/css/addHover.png").toExternalForm())); // Change to hover image
 
                 FadeTransition fadeIn = new FadeTransition(Duration.millis(50), addButton);
                 fadeIn.setFromValue(0.0); // Start invisible
@@ -817,7 +817,7 @@ public class transactionController implements Initializable {
 
             // After fade-out, revert to the default image and fade it in
             fadeOut.setOnFinished(e -> {
-                addButton.setImage(new Image("css/add.png")); // Revert to default image
+                addButton.setImage(new Image(getClass().getResource("/css/add.png").toExternalForm())); // Revert to default image
 
                 FadeTransition fadeIn = new FadeTransition(Duration.millis(50), addButton);
                 fadeIn.setFromValue(0.0); // Start invisible
@@ -839,7 +839,7 @@ public class transactionController implements Initializable {
 
             // After fade-out, change the image and fade it in
             fadeOut.setOnFinished(e -> {
-                saveButton.setImage(new Image("css/saveHover.png")); // Change to hover image
+                saveButton.setImage(new Image(getClass().getResource("/css/saveHover.png").toExternalForm())); // Change to hover image
 
                 FadeTransition fadeIn = new FadeTransition(Duration.millis(50), saveButton);
                 fadeIn.setFromValue(0.0); // Start invisible
@@ -860,7 +860,7 @@ public class transactionController implements Initializable {
 
             // After fade-out, revert to the default image and fade it in
             fadeOut.setOnFinished(e -> {
-                saveButton.setImage(new Image("css/save.png")); // Revert to default image
+                saveButton.setImage(new Image(getClass().getResource("/css/save.png").toExternalForm())); // Revert to default image
 
                 FadeTransition fadeIn = new FadeTransition(Duration.millis(50), saveButton);
                 fadeIn.setFromValue(0.0); // Start invisible

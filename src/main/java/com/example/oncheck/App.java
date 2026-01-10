@@ -44,8 +44,6 @@ public class App extends Application {
             loginController obje = new loginController();
             obje.print();
             rootPane = new StackPane();
-            URL res = getClass().getResource("/css/Logo-removebg-preview.png");
-            System.out.println(res);  // Should print non-null URL
             Parent mainView = FXMLLoader.load(getClass().getResource("login.fxml"));
             rootPane.getChildren().add(mainView);  // Set Main.fxml as the initial view
             Scene scene = new Scene(rootPane);

@@ -123,7 +123,7 @@ public class LinkedNode implements Serializable {
 
             // After fade-out, change the image and fade it in
             fadeOut.setOnFinished(e -> {
-                backButton.setImage(new Image("/actingSystem/css/backButtonHover.png")); // Change the image
+                backButton.setImage(new Image(getClass().getResource("/css/backButtonHover.png").toExternalForm())); // Change the image
 
                 FadeTransition fadeIn = new FadeTransition(Duration.millis(50), backButton);
                 fadeIn.setFromValue(0.0); // Start invisible
@@ -144,7 +144,7 @@ public class LinkedNode implements Serializable {
 
             // After fade-out, change back to the default image and fade it in
             fadeOut.setOnFinished(e -> {
-                backButton.setImage(new Image("/actingSystem/css/backButton.png")); // Revert to default image
+                backButton.setImage(new Image(getClass().getResource("/css/backButton.png").toExternalForm())); // Revert to default image
 
                 FadeTransition fadeIn = new FadeTransition(Duration.millis(50), backButton);
                 fadeIn.setFromValue(0.0); // Start invisible

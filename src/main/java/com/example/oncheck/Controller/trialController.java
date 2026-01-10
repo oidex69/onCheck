@@ -44,7 +44,7 @@ public class trialController implements Initializable {
 
     public void goMain(ActionEvent event){
         try {
-            App.changeScene("/actingSystem/fxml/Main3.0.fxml","MainMenu",null,false,true);
+            App.changeScene("Main3.0.fxml","MainMenu",null,false,true);
         } catch (Exception e) {
 
         }

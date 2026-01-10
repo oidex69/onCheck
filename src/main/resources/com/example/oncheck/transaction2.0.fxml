@@ -71,7 +71,7 @@
                      </font></Label>
                </children>
             </HBox>
-            <GridPane fx:id="gridPane" accessibleRole="SCROLL_PANE" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" nodeOrientation="LEFT_TO_RIGHT" prefHeight="446.0" prefWidth="749.0" stylesheets="@css/transaction.css" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="1.0" AnchorPane.topAnchor="0.0">
+            <GridPane fx:id="gridPane" accessibleRole="SCROLL_PANE" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" nodeOrientation="LEFT_TO_RIGHT" prefHeight="446.0" prefWidth="749.0" stylesheets="@../../../css/transaction.css" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="1.0" AnchorPane.topAnchor="0.0">
               <columnConstraints>
                 <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" prefWidth="100.0" />
                 <ColumnConstraints hgrow="ALWAYS" minWidth="10.0" prefWidth="100.0" />
@@ -135,8 +135,8 @@
       </AnchorPane>
    </children>
    <stylesheets>
-      <URL value="@css/Background.css" />
-      <URL value="@css/transaction.css" />
-      <URL value="@css/Button.css" />
+      <URL value="@../../../css/Background.css" />
+      <URL value="@../../../css/transaction.css" />
+      <URL value="@../../../css/Button.css" />
    </stylesheets>
 </AnchorPane>

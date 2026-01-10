@@ -12,7 +12,7 @@
 <?import javafx.scene.layout.GridPane?>
 <?import javafx.scene.text.Font?>
 
-<AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oncheck.Controller.legderMenuController">
+<AnchorPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/17.0.14" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.oncheck.Controller.legderMenuController">
    <children>
       <AnchorPane fx:id="topAnchor" layoutY="-3.0" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="90.0" prefWidth="750.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
          <children>
@@ -31,7 +31,7 @@
                <graphic>
                   <ImageView fx:id="backButton" fitHeight="29.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true">
                      <image>
-                        <Image url="@css/backButton.png" />
+                        <Image url="@../../../css/backButton.png" />
                      </image>
                   </ImageView>
                </graphic>
@@ -62,8 +62,8 @@
       </AnchorPane>
    </children>
    <stylesheets>
-      <URL value="@css/Background.css" />
-      <URL value="@css/Button.css" />
-      <URL value="@css/ledgerMenu.css" />
+      <URL value="@../../../css/Background.css" />
+      <URL value="@../../../css/Button.css" />
+      <URL value="@../../../css/ledgerMenu.css" />
    </stylesheets>
 </AnchorPane>

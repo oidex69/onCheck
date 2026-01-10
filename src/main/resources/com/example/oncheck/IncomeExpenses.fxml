@@ -152,7 +152,7 @@
                <graphic>
                   <ImageView fx:id="backButton" fitHeight="29.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true">
                      <image>
-                        <Image url="@css/backButton.png" />
+                        <Image url="@../../../css/backButton.png" />
                      </image>
                   </ImageView>
                </graphic>
@@ -161,8 +161,8 @@
       </AnchorPane>
    </children>
    <stylesheets>
-      <URL value="@css/Background.css" />
-      <URL value="@css/Button.css" />
-      <URL value="@css/incomeExpense.css" />
+      <URL value="@../../../css/Background.css" />
+      <URL value="@../../../css/Button.css" />
+      <URL value="@../../../css/incomeExpense.css" />
    </stylesheets>
 </AnchorPane>
